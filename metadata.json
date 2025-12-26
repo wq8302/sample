@@ -1,0 +1,7 @@
+{
+  "name": "ZenDine - Intelligent Order Management",
+  "description": "A sophisticated table-side order management system with AI-powered dish suggestions, multi-station printer routing, and smart ordering limitations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
